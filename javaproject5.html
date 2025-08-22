@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="result1"></h1>
+    
+    <h6 id="code1"></h6>
+    <h6 id="code2"></h6>
+    <h6 id="code3"></h6>
+    <h6 id="code4"></h6>
+    <h6 id="code5"></h6>
+    <h6 id="code6"></h6>
+    <h6 id="code7"></h6>
+    <h6 id="code8"></h6>
+   
+    <script>
+        var subject = ["Math", "English", "History", "Science",]
+        for(i = 0;i < subject.length; i++){
+            var result = subject[i] + " is a subject" + "<br>"
+            document.write(result)
+        }
+        
+
+            subject.pop()
+            document.getElementById("code2").innerHTML = subject
+
+            subject.push("PE")
+            document.getElementById("code3").innerHTML = subject
+
+            subject.shift()
+            document.getElementById("code4").innerHTML = subject
+
+            subject.unshift("BGS")
+            document.getElementById("code5").innerHTML = subject
+
+            subject.splice(2, 2, "Agriculture", "Home science")
+            document.getElementById("code6").innerHTML = subject
+
+            var maege = subject.concat(subject)
+            document.getElementById("code7").innerHTML = maege
+        
+
+    
+
+        function first() {
+            console.log("I am the first function")
+            first()
+        }
+
+        function second() {
+            console.log("I am the second function")
+            third()
+        }
+            
+        function third() {
+            console.log("I am the third function")
+        }
+        second()
+        
+
+
+
+    </script>
+    
+</body>
+</html>
